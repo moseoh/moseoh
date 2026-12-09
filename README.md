@@ -9,8 +9,7 @@ Backend & Platform Engineer — building services, the infra they run on, and th
 &nbsp;&nbsp;&nbsp;&nbsp;↳ backported to [jdk27u#167](https://github.com/openjdk/jdk27u/pull/167) · [jdk25u-dev#883](https://github.com/openjdk/jdk25u-dev/pull/883)
 
 **[open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)** · ⭐ 5.1k\
-&nbsp;&nbsp;• [#50396](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/50396) [receiver/hostmetrics] Add hardware temperature scraper (co-authored)\
-&nbsp;&nbsp;&nbsp;&nbsp;↳ original work in [#49097](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/49097)\
+&nbsp;&nbsp;• [#50396](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/50396) [receiver/hostmetrics] Add hardware temperature scraper (co-authored [#49097](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/49097))\
 &nbsp;&nbsp;• [#41036](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/41036) [receiver/receivercreator] Fix incorrect condition in filterConsumerSignals for traces filtering
 
 **[stablyai/orca](https://github.com/stablyai/orca)** · ⭐ 168.4k\
